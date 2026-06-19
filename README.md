@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/bhala-srinivash-nse-trading-skills-badge.png)](https://mseep.ai/app/bhala-srinivash-nse-trading-skills)
+
 # Indian Stock Trading Skills for Claude Code
 
 > 9 AI-powered trading analysis skills for NSE/BSE Indian equity markets. Technical analysis, position sizing, risk management, Fibonacci, RSI divergence, and more — all inside your terminal.
