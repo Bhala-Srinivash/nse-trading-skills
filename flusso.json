@@ -1,0 +1,12 @@
+{
+  "schema": "flusso.strategy/v1",
+  "name": "NSE equity position sizing",
+  "summary": "Compute whole-share risk and exposure limits, then identify the binding portfolio constraint.",
+  "kind": "prompt",
+  "markets": [
+    "equities"
+  ],
+  "strategyType": "portfolio_allocation",
+  "decision": "rules",
+  "prompt": "position-sizing/SKILL.md"
+}
